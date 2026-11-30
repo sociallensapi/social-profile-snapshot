@@ -108,6 +108,8 @@ The snapshot is the starting point. Two other official skills go deeper on the s
 
 - MCP server: https://github.com/sociallensapi/sociallens-mcp
 - Setup guide for the MCP server: https://sociallens.dev/blog/social-media-mcp-server-ai-agent-data
+
+Full guide: https://sociallens.dev/blog/social-media-profile-analysis-ai-agent
 - More guides: https://sociallens.dev/blog
 
 ## License
